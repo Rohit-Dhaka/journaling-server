@@ -1,0 +1,64 @@
+# -------------------------------
+# Node.js dependencies
+# -------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# -------------------------------
+# Environment variables
+# -------------------------------
+.env.development.local
+.env.test.local
+.env.production.local
+
+# -------------------------------
+# Build and cache folders
+# -------------------------------
+dist/
+build/
+.cache/
+.tmp/
+coverage/
+
+# -------------------------------
+# Logs
+# -------------------------------
+logs
+*.log
+logs/*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# -------------------------------
+# OS / Editor system files
+# -------------------------------
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+*.swo
+
+# -------------------------------
+# Uploads / Temp files
+# -------------------------------
+uploads/
+temp/
+*.bak
+*.tmp
+
+# -------------------------------
+# Optional: if using TypeScript
+# -------------------------------
+*.tsbuildinfo
+
+# -------------------------------
+# Optional: if using testing
+# -------------------------------
+jest/
+coverage/
+config.bat
